@@ -311,7 +311,7 @@ extern "C" void app_main()
     esp_console_repl_config_t config = ESP_CONSOLE_REPL_CONFIG_DEFAULT();
     config.prompt = kPrompt;
     config.max_cmdline_length = 96;
-    config.max_cmdline_args = 4;
+    config.max_cmdline_args = 8;
     config.max_history_len = 8;
     config.history_save_path = nullptr;
 #if CONFIG_BRINGUP_U213_OTA

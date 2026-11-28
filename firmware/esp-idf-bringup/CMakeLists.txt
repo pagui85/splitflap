@@ -19,7 +19,8 @@ else()
     project(splitflap_s3_bringup VERSION 0.3.0)
 endif()
 if(SPLITFLAP_WAVESHARE_7E AND (NOT CONFIG_BRINGUP_WAVESHARE_7E
-                              OR NOT CONFIG_SPIRAM_SPEED_80M
+                              OR (NOT CONFIG_SPIRAM_SPEED_80M
+                                  AND NOT CONFIG_SPIRAM_SPEED_200M)
                               OR NOT CONFIG_APP_PROJECT_VER STREQUAL "0.7.0"))
     message(FATAL_ERROR "Use the dedicated U213 OTA + Waveshare 7E defaults.")
 endif()

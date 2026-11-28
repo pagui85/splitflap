@@ -1,5 +1,5 @@
 idf_component_register(SRCS "display.cpp" "dashboard.cpp" "panel_timing.c" INCLUDE_DIRS "."
-    PRIV_REQUIRES esp_lcd esp_driver_i2c esp_hw_support esp_timer esp_app_format esp_psram bringup_ethernet bringup_ota)
+    PRIV_REQUIRES esp_mm esp_lcd esp_driver_i2c esp_hw_support esp_timer esp_app_format esp_psram bringup_ethernet bringup_ota)
 target_compile_features(${COMPONENT_LIB} PRIVATE cxx_std_17)
 
 idf_build_get_property(logo_python PYTHON)
